@@ -1,0 +1,82 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+.head{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: url('https://thf.bing.com/th/id/OIP.E9J50SiUXWO0U-J-lXtwBAHaCf?w=321&h=117&c=7&r=0&o=7&cb=thfc1falcon2&dpr=1.5&pid=1.7&rm=3');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    opacity: 60px;
+
+}
+.container{
+    border: 1px solid blue;
+    padding: 10px;
+    border-radius: 40px;
+}
+.list{
+    font-family: poppins sans-serif;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    /* padding: 20px; */
+    gap: 20px;
+    list-style: none;
+    color: hsl(210, 96%, 80%);
+    
+}
+.li{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    
+
+}
+.Mission-name{
+    position: absolute;
+    left: 450px;
+    color: whitesmoke;
+    font-family: poppins sans-serif;
+    font-size: 20px;
+    font-style: italic;
+}
+.Mission-destination{
+    padding-left: 150px;
+    margin: auto;
+    color: darkblue;
+}
+.Mission-crew{
+    position: absolute;
+    right: 450px;
+    color: antiquewhite;
+    
+}
+.status{
+    font-size: 30px;
+    font-style: italic;
+     transition: color 1s linear;
+}
+.status:hover{
+    color: #9e0059;
+    
+}
+button{
+    font-size: 25px;
+    padding: 8px;
+    border-radius: 20px;
+    margin-left: 95px;
+   
+}
+
+
+
+  
